@@ -10,7 +10,7 @@ The pipeline automates the entire application delivery lifecycle — from develo
 ---
 # 🏗️ **Architecture**
 
-<img width="1710" height="508" alt="image" src="https://github.com/user-attachments/assets/465b3a48-8331-49b3-8c05-5e1e937069ef" />
+<img width="1710" height="508" alt="Architecture Diagram" src="https://github.com/user-attachments/assets/bfc057ff-befe-465a-b913-9aec6b674518" />
 
 
 ### **End-to-end flow:**
@@ -90,7 +90,8 @@ Below are the key screenshots for the CI/CD and deployment process. Click each s
 <details>
 <summary>🔵 1. CI Pipeline Run (GitHub Actions)</summary>
 
-<img width="1412" height="556" alt="2  GitHub Actions CI Workflow" src="https://github.com/user-attachments/assets/cdb13d9b-55b1-4402-9bae-e9ec57c23651" />
+<img width="1412" height="556" alt="1  GitHub Actions CI Workflow" src="https://github.com/user-attachments/assets/878329e5-d18e-4cb8-906a-2f72a1256535" />
+
 
 </details>
 
@@ -99,7 +100,9 @@ Below are the key screenshots for the CI/CD and deployment process. Click each s
 <details>
 <summary>🔵 2. Docker Hub – Image Pushed</summary>
 
-![dockerhub](path-to-your-image)
+<img width="877" height="481" alt="2  Docker Hub Repository" src="https://github.com/user-attachments/assets/a04531d1-96bb-47b0-bfc0-2a84070b5b6c" />
+
+
 
 </details>
 
@@ -108,7 +111,7 @@ Below are the key screenshots for the CI/CD and deployment process. Click each s
 <details>
 <summary>🔵 3. Argo CD – Application Synced</summary>
 
-![argocd](path-to-your-image)
+<img width="1356" height="848" alt="3  Argo CD" src="https://github.com/user-attachments/assets/21f8e45c-04aa-438b-bcf2-58c051858875" />
 
 </details>
 
@@ -117,7 +120,8 @@ Below are the key screenshots for the CI/CD and deployment process. Click each s
 <details>
 <summary>🔵 4. EKS Workloads – Pod Status</summary>
 
-![eks-pods](path-to-your-image)
+<img width="587" height="67" alt="4  Amazon EKS Workloads (Pods Running)" src="https://github.com/user-attachments/assets/ade306e9-d7f8-41cb-b765-652d1007fe05" />
+
 
 </details>
 
@@ -126,7 +130,8 @@ Below are the key screenshots for the CI/CD and deployment process. Click each s
 <details>
 <summary>🔵 5. Application Load Balancer (Ingress)</summary>
 
-![alb](path-to-your-image)
+<img width="1901" height="895" alt="5  Application Accessible in Browser" src="https://github.com/user-attachments/assets/0c28c717-8b8d-4a03-a5b3-1d9a0b36a2c2" />
+
 
 </details>
 
